@@ -50,7 +50,6 @@ PTSource MiniVMDOS is a multitasking, multiuser professional operating system in
 * [MiniVMDOS User Manager](https://wiki.ptsource.eu/soft/mvmdos/utilities)
 * [MiniVMDOS Menu Shell](https://wiki.ptsource.eu/soft/mvmdos/utilities#menushell)
 * [MiniVMDOS Enhanced Disk Performance Driver](https://wiki.ptsource.eu/soft/mvmdos/utilities#vmcache)
-* [Online Help System](https://wiki.ptsource.eu/soft/mvmdos/tutorial)
 * UNIX and CMD style commands
 * ZIP & UNZIP
 * ARJ & UNARJ
