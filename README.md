@@ -6,7 +6,7 @@ DOS, or Disk Operating System, holds a significant place in computing history as
 ### Current version 9 Final Released (23/11/2026)
 #### [![ko-fi](/images/ko-fi.png)](https://ko-fi.com/ptsource) For updates, change logs or to buy us a coffee.
 
-PTSource MiniVMDOS is a multitasking, multiuser professional operating system in the lineage of DOS operating systems intended to run legacy software inside [PTSource MiniVM](https://wiki.ptsource.eu/soft/ptminivm/start) for Windows x86 and x64 100% compatible with MS-DOS, PC-DOS, DR-DOS and with Windows 3.11 enhanced mode support. Although PTSource MiniVMDOS is a real DOS system and can be installed on real hardware or other virtual machines with the provided tools, it comes preconfigured and optimized for [PTSource MiniVM](https://wiki.ptsource.eu/soft/ptminivm/start) wich permits transparent web and network access seamlessly into its familiar command-line interface and moreover, it introduces native support for printing text to Windows printers, streamlining document management across platforms. With network support, users can effortlessly collaborate and share resources in real-time, enhancing productivity and efficiency.
+PTSource MiniVMDOS is a multitasking, multiuser professional operating system in the lineage of DOS operating systems intended to run legacy software inside [PTSource MiniVM](https://store.ptsource.eu/soft/ptminivm/start) for Windows x86 and x64 100% compatible with MS-DOS, PC-DOS, DR-DOS and with Windows 3.11 enhanced mode support. Although PTSource MiniVMDOS is a real DOS system and can be installed on real hardware or other virtual machines with the provided tools, it comes preconfigured and optimized for [PTSource MiniVM](https://store.ptsource.eu/soft/ptminivm/start) wich permits transparent web and network access seamlessly into its familiar command-line interface and moreover, it introduces native support for printing text to Windows printers, streamlining document management across platforms. With network support, users can effortlessly collaborate and share resources in real-time, enhancing productivity and efficiency.
 
 |  System requirements  |
 |         :---:         | 
@@ -14,7 +14,7 @@ PTSource MiniVMDOS is a multitasking, multiuser professional operating system in
 
 ## Download
 
- [![Maintenance](/images/maintained.svg)](https://wiki.ptsource.eu/soft/mvmdos/start) [![You can download here.](/images/version-9-red.svg)](https://wiki.ptsource.eu/soft/mvmdos/start) [![You can download here.](/images/download-here-green.svg)](https://wiki.ptsource.eu/soft/mvmdos/start) [![Help here.](/images/docs-here-blue.svg)](https://wiki.ptsource.eu/soft/mvmdos/start)
+ [![Maintenance](/images/maintained.svg)](https://store.ptsource.eu/soft/mvmdos/start) [![You can download here.](/images/version-9-red.svg)](https://ko-fi.com/s/3fd425dee7) [![You can download here.](/images/download-here-green.svg)](https://ko-fi.com/s/3fd425dee7) [![Help here.](/images/docs-here-blue.svg)](https://store.ptsource.eu/soft/mvmdos/start)
  
 ## Screenshots
 ### Terminal
@@ -35,14 +35,14 @@ PTSource MiniVMDOS is a multitasking, multiuser professional operating system in
 * [PTSource PTSGET](https://store.ptsource.eu/soft/ptsget/start) package manager included
 * [PTSource MiniVMDOS SDK](https://store.ptsource.eu/soft/mvmdos/devel) available for developers
 * Network support and multiuser environment
-* [PTSource Guides](https://wiki.ptsource.eu/files_16bits#ptguides) reader and compiler included
-* [PTSource Basic](https://wiki.ptsource.eu/files_16bits#ptbasic) interpreter and compiler included
-* [PTSource Calc](https://wiki.ptsource.eu/files_16bits#ptcalc) included
-* [MiniVMDOS Commander](https://wiki.ptsource.eu/soft/mvmdos/screenshots#commander) included
-* [MiniVMDOS XSystem](https://wiki.ptsource.eu/soft/mvmdos/screenshots#xsystem) included
-* [MiniVMDOS CP/M-80 Sub-System](https://wiki.ptsource.eu/soft/mvmdos/screenshots#cpm) included
-* [MiniVMDOS Enhanced Memory Manager](https://wiki.ptsource.eu/soft/mvmdos/utilities#memmanager) included
-* [Internal TINY AI Neural Engine](https://wiki.ptsource.eu/soft/mvmdos/utilities#tiny) included
+* [PTSource Guides](https://store.ptsource.eu/files_16bits#ptguides) reader and compiler included
+* [PTSource Basic](https://store.ptsource.eu/files_16bits#ptbasic) interpreter and compiler included
+* [PTSource Calc](https://store.ptsource.eu/files_16bits#ptcalc) included
+* [MiniVMDOS Commander](https://store.ptsource.eu/soft/mvmdos/screenshots#commander) included
+* [MiniVMDOS XSystem](https://store.ptsource.eu/soft/mvmdos/screenshots#xsystem) included
+* [MiniVMDOS CP/M-80 Sub-System](https://store.ptsource.eu/soft/mvmdos/screenshots#cpm) included
+* [MiniVMDOS Enhanced Memory Manager](https://store.ptsource.eu/soft/mvmdos/utilities#memmanager) included
+* [Internal TINY AI Neural Engine](https://store.ptsource.eu/soft/mvmdos/utilities#tiny) included
 * DPMI support and VDM based multitasking
 * VESA Graphics
 * 300+ DOS Commands and Utilities
@@ -51,9 +51,9 @@ PTSource MiniVMDOS is a multitasking, multiuser professional operating system in
 * Docs Viewer Included (doc|wkb)
 * Spreadsheets Viewer Included (dbf|xls|wrk|wr1|wkt|wks|wkq|wk1)
 * Archives Extractor Included (zoo|zip|rar|pak|lzh|lim|lha|ice|hyp|arj|arc)
-* [MiniVMDOS User Manager](https://wiki.ptsource.eu/soft/mvmdos/utilities)
-* [MiniVMDOS Menu Shell](https://wiki.ptsource.eu/soft/mvmdos/utilities#menushell)
-* [MiniVMDOS Enhanced Disk Performance Driver](https://wiki.ptsource.eu/soft/mvmdos/utilities#vmcache)
+* [MiniVMDOS User Manager](https://store.ptsource.eu/soft/mvmdos/utilities)
+* [MiniVMDOS Menu Shell](https://store.ptsource.eu/soft/mvmdos/utilities#menushell)
+* [MiniVMDOS Enhanced Disk Performance Driver](https://store.ptsource.eu/soft/mvmdos/utilities#vmcache)
 * UNIX and CMD style commands
 * ZIP & UNZIP
 * ARJ & UNARJ
@@ -71,7 +71,7 @@ PTSource MiniVMDOS is a multitasking, multiuser professional operating system in
 * TCP/IP NetNode Client and Driver
 * Lynx, Gopher, WGET, FTP, IRC, RSYNC, VNC, SSH and more...
 * 100% Compatible with MS-DOS, PC-DOS, DR-DOS
-* [Windows 3.11 Enhanced Mode Support](https://wiki.ptsource.eu/soft/mvmdos/screenshots#win311)
+* [Windows 3.11 Enhanced Mode Support](https://store.ptsource.eu/soft/mvmdos/screenshots#win311)
 
 
 **Info :** Use login root and and password root in first login.
@@ -100,7 +100,7 @@ MiniVMDOS pays tribute to [Gary Kildall](https://en.wikipedia.org/wiki/Gary_Kild
 * Hobby and Preservation. Retrocomputing communities work to preserve and maintain vintage systems. While its obsolete for general-purpose use, DOS still has a niche but meaningful role in legacy support, education, hobbyist computing, and industrial systems. In the right hands, its still a useful and fascinating platform.
 
 ## Homepage & Group
-[![Visit homepage.](/images/homepage-here-yellowgreen.svg)](https://wiki.ptsource.eu/soft/mvmdos/start)
+[![Visit homepage.](/images/homepage-here-yellowgreen.svg)](https://store.ptsource.eu/soft/mvmdos/start)
 [![Visit group.](/images/facebook.svg)](https://www.facebook.com/groups/retrosoftware)
 
 <p align="center" width="100%">
